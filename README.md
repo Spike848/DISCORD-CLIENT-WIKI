@@ -484,3 +484,5 @@ Librerie e framework per scrivere selfbot o client che usano un account utente.
 ---
 
 365 progetti in 12 categorie. Manca un client o un dato è sbagliato? Apri una issue o una pull request.
+
+© 2026 Spike848. Tutti i diritti riservati: è vietato copiare o ripubblicare questo contenuto senza permesso. Vedi [LICENSE](LICENSE).
