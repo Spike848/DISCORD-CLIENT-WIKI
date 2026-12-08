@@ -13,7 +13,6 @@ L'elenco in italiano dei client di Discord, ufficiali e non, dei mod e degli str
   - 🔴 **Fermo**: nessun aggiornamento da oltre un anno.
   - 🗄️ **Archiviato**: chiuso dall'autore, il codice resta consultabile.
   - 🧪 **In sviluppo**: non ancora disponibile al pubblico.
-  - ⚠️ **Sospetto**: ha i segni dello spam o del malware (copia di un progetto famoso da un account sconosciuto, descrizione da esca). Queste voci stanno in fondo alla loro tabella: il link serve a vederle, non scaricare niente.
 - **Licenza**: quella dichiarata nel repository; "—" se manca.
 - I dati sono aggiornati all'8 dicembre 2026.
 
@@ -67,12 +66,15 @@ Si installano dentro l'app ufficiale di Discord (o nella versione web) e la este
 | [powercord](https://github.com/powercord-org/powercord) | Windows, macOS, Linux | JavaScript | MIT | 🔴 Fermo | Mod storico con plugin e temi; sviluppo concluso, il testimone è passato a Replugged. |
 | [GooseMod](https://github.com/GooseMod/GooseMod) | Windows, macOS, Linux, browser | JavaScript | MIT | 🗄️ Archiviato | Mod basato su un negozio di plugin; abbandonato. |
 | [simple-discord-loader](https://github.com/intrnl/simple-discord-loader) | Windows, macOS, Linux | JavaScript | — | 🔴 Fermo | Caricatore minimale di script per il client desktop. |
+| [Vencord](https://github.com/shellleechsalvage/Vencord) | Windows | — | GPL-3.0 | 🟢 Attivo | Repository che si presenta come ricarica di Vencord (installer e archivio portatile con Vesktop), pubblicata da un account creato a novembre 2026; non risulta documentazione pubblica che la indichi come dannosa. |
+| [BetterDiscord](https://github.com/betterdiscordbd/BetterDiscord) | Windows, macOS, Linux | TypeScript | MIT | 🟢 Attivo | Repository che si presenta come BetterDiscord con uno zip scaricabile e descrizione ricca di parole chiave; non risulta documentazione pubblica che la indichi come dannosa. |
 | [Fcord](https://github.com/ellecrydansmesdm/Fcord) | Windows, macOS, Linux | — | GPL-3.0 | 🟢 Attivo | Mod del client desktop di Discord con molti plugin; il rilascio include installer Windows, pacchetti macOS e Linux ed estensioni per browser. |
 | [Discordlate](https://github.com/Lorenzune/Discordlate) | Windows | JavaScript | — | 🟡 Rallentato | Iniettore indipendente per il client desktop ufficiale di Discord che aggiunge la traduzione bidirezionale dei messaggi tramite Google Translate. |
 | [Daucord](https://github.com/realdausita/Daucord) | Windows, browser | TypeScript | GPL-3.0 | 🟢 Attivo | Mod leggera di Discord con 609 plugin, installer a un clic e aggiornamenti verificati con SHA-256. |
 | [Vestra](https://github.com/deAYS/Vestra) | Windows | TypeScript | MIT | 🟢 Attivo | Mod desktop open source di Discord con API plugin, libreria di temi e gestore per Windows. |
 | [Resocord](https://github.com/resocord/Resocord) | Windows | TypeScript | GPL-3.0 | 🟢 Attivo | Client Discord personalizzato per la comunità araba, interfaccia in arabo e inglese, con pannello audio avanzato; per Windows 10 e 11. |
 | [Platinum](https://github.com/resocord/Platinum) | Windows | — | — | 🟢 Attivo | Edizione 'Platinum' di Resocord con pannello voce avanzato e aggiornamenti automatici; scarse informazioni nel repository. |
+| [BetterDiscord](https://github.com/Shlo3796/BetterDiscord) | Windows | TypeScript | MIT | 🟢 Attivo | Repository che si presenta come BetterDiscord, senza release e con download su un sito GitHub Pages esterno; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [doiksub](https://github.com/ghxstprey/doiksub) | Windows, macOS, Linux, browser | TypeScript | GPL-3.0 | 🟢 Attivo | Fork di Vencord con una selezione di plugin, pacchetti di funzioni propri e plugin presi da Equicord; funziona anche nel browser. |
 | [Mecord](https://github.com/menscho/Mecord) | Windows | TypeScript | — | 🟢 Attivo | Mod in Rust per l'app desktop di Discord su Windows con plugin, temi e negozio di plugin firmato; non ufficiale e contro i ToS. |
 | [BetterDiscordApp](https://github.com/Jiiks/BetterDiscordApp) | Windows, macOS, Linux | JavaScript | MIT | 🗄️ Archiviato | Ramo storico e deprecato di BetterDiscord, la mod con plugin e temi per l'app desktop, poi proseguita altrove. |
@@ -103,9 +105,6 @@ Si installano dentro l'app ufficiale di Discord (o nella versione web) e la este
 | [veil](https://github.com/grngxd/veil) | Windows, macOS, Linux | TypeScript | — | 🔴 Fermo | Mod del client Discord basata su script, scritta in TypeScript. |
 | [mdga](https://github.com/BxdiS/mdga) | Windows, macOS, Linux | TypeScript | GPL-3.0 | 🟢 Attivo | Mod del client Discord che rimuove le promozioni Nitro, le Quest, le pubblicità e i cosmetici a pagamento. |
 | [yelm](https://github.com/adryd325/yelm) | Windows, macOS, Linux | JavaScript | — | 🗄️ Archiviato | Archivio di una mod privata del client Discord sviluppata attorno al 2017, descritta come patcher. |
-| ⚠️ [Vencord](https://github.com/shellleechsalvage/Vencord) <sub>(shellleechsalvage)</sub> | Windows | — | GPL-3.0 | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Ricarica di Vencord da account sconosciuto, con descrizione piena di parole chiave; origine non verificabile. |
-| ⚠️ [BetterDiscord](https://github.com/betterdiscordbd/BetterDiscord) <sub>(betterdiscordbd)</sub> | Windows, macOS, Linux | TypeScript | MIT | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Copia di BetterDiscord con descrizione da esca per download gratuiti e confronti con Vencord; origine dubbia. |
-| ⚠️ [BetterDiscord](https://github.com/Shlo3796/BetterDiscord) <sub>(Shlo3796)</sub> | Windows | TypeScript | MIT | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Copia di BetterDiscord pubblicata da un account sconosciuto, con download su un sito esterno e senza legame verificabile con il progetto originale. |
 
 ## Client desktop basati sul web
 
@@ -133,19 +132,19 @@ App separate dal client ufficiale che caricano però l'interfaccia web di Discor
 | [nixcord-discord](https://github.com/gulfashwrench/nixcord-discord) | — | Rust | Altra | 🟢 Attivo | Repository con file eterogenei (dll, py, rs, go) e senza README, con descrizione generica; origine poco chiara. |
 | [dislite2](https://github.com/Storm99999/dislite2) | Windows | HTML | MIT | 🔴 Fermo | Client Discord leggero per Windows in C# con interfaccia HTML mostrata in una WebView; senza voce. |
 | [LightWebCord](https://github.com/ehumanreal/LightWebCord) | Web | HTML | MIT | 🟡 Rallentato | Client web leggero in Node.js e Socket.io per chattare in canali scelti di un server senza accedere con un account Discord. |
+| [discord-desktop-client](https://github.com/discord-desktop-client/discord-desktop-client) | Windows, Linux | TypeScript | MIT | 🟢 Attivo | Repository che si presenta come client desktop Discord con plugin Vencord e distribuisce un archivio 7z; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [WaveCord](https://github.com/ZickZenni/WaveCord) | Windows, macOS, Linux | TypeScript | MIT | 🗄️ Archiviato | Client desktop open source con gestione di plugin, orientato a privacy e personalizzazione; non aggiornato dal 2024. |
 | [Bazinga](https://github.com/bliper2/Bazinga) | Windows, macOS, Linux | TypeScript | GPL-3.0 | 🟢 Attivo | Client desktop Electron con Equicord integrato, 25 plugin aggiuntivi e temi. |
 | [Vessel](https://github.com/SauravSreejith/Vessel) | Linux | JavaScript | — | 🟢 Attivo | Wrapper Electron leggero per Discord su Linux, distribuito come AppImage. |
 | [TwinCord](https://github.com/Peragami/TwinCord) | Windows | C# | — | 🟢 Attivo | Wrapper leggero di Discord per Windows (C#, WebView2) che permette di tenere due account aperti insieme. |
 | [meoew.com](https://github.com/sqzass/meoew.com) | Windows, macOS, Linux | TypeScript | GPL-3.0 | 🟢 Attivo | Fork di Vesktop con il mod doiksub già installato al posto di Vencord; condivisione schermo con audio su Linux. |
 | [Pingcord](https://github.com/Giveaways-plusplus/Pingcord) | Windows | JavaScript | — | 🔴 Fermo | Client locale per Windows che si installa con uno script; sviluppo interrotto. |
+| [Lightcord](https://github.com/thelightcord/Lightcord) | Windows | — | GPL-3.0 | 🔴 Fermo | Repository che si presenta come Lightcord, client Discord personalizzabile, con ultimo aggiornamento a gennaio 2025; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [rustCord](https://github.com/ulughann/rustCord) | Windows | — | — | 🔴 Fermo | Piccolo client di circa 5 MB costruito con Pake e Tauri, dimostrativo e con poche funzioni. |
 | [OrganicCord](https://github.com/aMathyzinn/OrganicCord) | Windows | TypeScript | GPL-3.0 | 🟢 Attivo | Client desktop leggero e multi-account in Tauri, Rust e React, con voce, presenza e notifiche. |
 | [ventauri](https://github.com/lainsec/ventauri) | Windows, macOS, Linux | Rust | — | 🟡 Rallentato | Client desktop leggero in Tauri che inietta script e stili per integrare Vencord nell'app web. |
 | [equicord-safari-userscript](https://github.com/mbovezov/equicord-safari-userscript) | macOS, iOS (Safari) | JavaScript | GPL-3.0 | 🟢 Attivo | Caricatore sperimentale tramite userscript che porta Equicord su Safari. |
-| ⚠️ [discord-desktop-client](https://github.com/discord-desktop-client/discord-desktop-client) <sub>(discord-desktop-client)</sub> | Windows, Linux | TypeScript | MIT | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository con descrizione da esca di download ("free open-source") che cita Vencord; origine poco chiara. |
-| ⚠️ [Lightcord](https://github.com/thelightcord/Lightcord) <sub>(thelightcord)</sub> | Windows | — | GPL-3.0 | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository che si presenta come Lightcord, client personalizzabile, ma è una ricarica recente di un progetto dismesso nel 2021: da verificare. |
-| ⚠️ [Lightcord-FREE](https://github.com/outpunching/Lightcord-FREE) <sub>(outpunching)</sub> | Windows | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Pagina che offre link di download di una presunta versione gratuita di Lightcord, progetto dismesso: da verificare. |
+| [Lightcord-FREE](https://github.com/outpunching/Lightcord-FREE) | Windows | — | — | 🟢 Attivo | Repository che offre informazioni e un archivio di download di Lightcord Free, rimandando al sito lightcord.shop; non risulta documentazione pubblica che lo indichi come dannoso. |
 
 ## Client desktop nativi
 
@@ -217,7 +216,9 @@ Riscrivono il client da zero, senza browser né interfaccia web: consumano molta
 | [astra-ds-en](https://github.com/Flaim92/astra-ds-en) | Windows, Linux, macOS | C | GPL-3.0 | 🟢 Attivo | Client Discord scritto in C, molto leggero (circa 3 MB di RAM a riposo), con voce cifrata E2EE, thread e forum; macOS non testato. |
 | [rustcord](https://github.com/111citex/rustcord) | Windows, macOS, Linux | Rust | GPL-3.0 | 🟢 Attivo | Client Discord non ufficiale nativo in Rust con GPUI; progetto educativo che avverte del rischio per l'account. |
 | [Litecord](https://github.com/ganddtn40/Litecord) | Windows, Linux | Rust | GPL-3.0 | 🟢 Attivo | Client Discord nativo in Rust con Slint e Skia, senza motore browser, con voce, video e condivisione schermo. |
+| [RustCord](https://github.com/RustCord-desktop/RustCord) | Windows, macOS, Linux | Rust | Altra | 🟢 Attivo | Repository che si presenta come client Discord nativo in Rust per Windows, Linux e macOS, con un archivio 7z in release; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [VibeCord](https://github.com/NullPointerGang/VibeCord) | macOS | Swift | — | 🗄️ Archiviato | Client Discord in Swift per macOS; archiviato, il README spiega perché un client nativo è un vicolo cieco. |
+| [yapfast](https://github.com/Aspirationpneumoniadesertwillow707/yapfast) | — | — | Altra | 🟢 Attivo | Repository che riprende la descrizione del client Rust yapfast e rimanda a una pagina GitHub Pages per il download; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [NativeCord](https://github.com/gnustella-lab/NativeCord) | Windows | C++ | — | 🗄️ Archiviato | Client Discord nativo Win32 in C++17 ricostruito dalla build ufficiale 1.0.9262, senza Electron; repository archiviato. |
 | [discord-native](https://github.com/turin-dev/discord-native) | Windows | Dart | MIT | 🟢 Attivo | Client Discord nativo non ufficiale per Windows realizzato con Flutter, con voce v8, DAVE e WebRTC. |
 | [giskord](https://github.com/jogramming/giskord) | Linux | Go | — | 🔴 Fermo | Client GTK molto semplice, scritto per divertimento; funziona anche con account bot. |
@@ -237,8 +238,6 @@ Riscrivono il client da zero, senza browser né interfaccia web: consumano molta
 | [DisCpp](https://github.com/SeungheonOh/DisCpp) | Linux | C++ | MIT | 🗄️ Archiviato | Client in C++ pensato per l'uso da sola tastiera, senza mouse; archiviato e incompleto. |
 | [Lampcord](https://github.com/l6t9/Lampcord) | Android, iOS, Windows, macOS, Linux | Kotlin | GPL-3.0 | 🟢 Attivo | Client leggero in Kotlin Multiplatform con Material 3 per Android, iOS e desktop, in beta. |
 | [concord](https://github.com/darrylmorley/concord) | macOS | Swift | GPL-3.0 | 🟢 Attivo | Client discreto per la barra dei menu di macOS: Discord gira nascosto come servizio in background. |
-| ⚠️ [RustCord](https://github.com/RustCord-desktop/RustCord) <sub>(RustCord-desktop)</sub> | Windows, macOS, Linux | Rust | Altra | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Presunto client Rust per Windows, Linux e macOS; il repository distribuisce un archivio 7z e ha descrizione orientata al download, tipica dello SEO-spam. |
-| ⚠️ [yapfast](https://github.com/Aspirationpneumoniadesertwillow707/yapfast) <sub>(Aspirationpneumoniadesertwillow707)</sub> | — | — | Altra | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository senza codice dichiarato che copia la descrizione di un client Rust e usa tag estranei, tipici dello SEO-spam. |
 
 ## Client da terminale
 
@@ -294,6 +293,7 @@ Modifiche all'app ufficiale per Android e iOS, e client alternativi per disposit
 | [endcord-mobile](https://github.com/Endcord/endcord-mobile) | Android, iOS | TypeScript | OSL-3.0 | 🟢 Attivo | Versione mobile del progetto Endcord. |
 | [isocord](https://github.com/PalmDevs/isocord) | Android, iOS | TypeScript | Altra | 🟢 Attivo | Ricostruzione libera dell'app mobile in React Native. |
 | [Discord-WearOS](https://github.com/Zaffox/Discord-WearOS) | Wear OS | Kotlin | GPL-3.0 | 🟢 Attivo | Client per smartwatch Wear OS. |
+| [Voidcord-Apk](https://github.com/B-loom/Voidcord-Apk) | Android | — | — | 🟢 Attivo | Repository della versione Android di Voidcord, client per account utente e bot, con sito GitHub Pages; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [Discofi-Android](https://github.com/gtrxAC/Discofi-Android) | Android 4.x e precedenti | Java | MIT | 🟢 Attivo | Client Discord per vecchi dispositivi Android sotto la versione 5.0, versione Android di Discofi. |
 | [valenced](https://github.com/Valenced/valenced) | Android, iOS | TypeScript | GPL-3.0 | 🟢 Attivo | Modifica del client mobile di Discord con plugin, tra le più recenti nel monorepo. |
 | [astral](https://github.com/astral-app/astral) | Android, iOS | Rust | AGPL-3.0 | 🟢 Attivo | Mod nativa per Discord su iOS e Android con plugin Lua, temi e pacchetti di icone ed emoji. |
@@ -304,7 +304,6 @@ Modifiche all'app ufficiale per Android e iOS, e client alternativi per disposit
 | [poc](https://github.com/pyoncord/poc) | Android, iOS | TypeScript | BSD-3-Clause | 🗄️ Archiviato | Prova di concetto di mod mobile con caricamento lento dei moduli Metro; interrotta. |
 | [Bettercord-Patches](https://github.com/Kevz-ozz/Bettercord-Patches) | Android | Kotlin | GPL-3.0 | 🟢 Attivo | Raccolta di 170 patch offline per Discord su Android, da applicare con Morphe Manager. |
 | [discord-experiments-android](https://github.com/JRoy/discord-experiments-android) | Android | Java | Apache-2.0 | 🔴 Fermo | Patcher automatico dell'app Discord Android che abilita funzioni riservate ai dipendenti, come gli esperimenti. |
-| ⚠️ [Voidcord-Apk](https://github.com/B-loom/Voidcord-Apk) <sub>(B-loom)</sub> | Android | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Versione Android di Voidcord, client per account utente e bot con livello Vencord; il repository non ha descrizione utile. |
 
 ## Console, retro e dispositivi particolari
 
@@ -394,6 +393,10 @@ Non sono client, ma servono a installarli, configurarli o a usare versioni parti
 | [lc-installer-linux](https://github.com/Lightcord/lc-installer-linux) | Linux | Shell | GPL-3.0 | 🔴 Fermo | Installer per Lightcord su Linux; il client è stato dismesso nel 2021. |
 | [reliable-discord-client-irc-daemon](https://github.com/mk-fg/reliable-discord-client-irc-daemon) | Linux, Windows, macOS | Python | WTFPL | 🟢 Attivo | Demone IRC in Python che permette di usare Discord da un normale client IRC. |
 | [revenge-manager](https://github.com/revenge-mod/revenge-manager) | Android | Kotlin | OSL-3.0 | 🟢 Attivo | Applicazione Android per installare e usare la mod Revenge; è un fork. |
+| [Discord-Stable-Desktop-Full-Version-Desktop](https://github.com/CubeBoltHide/Discord-Stable-Desktop-Full-Version-Desktop) | Windows | — | — | 🟢 Attivo | Repository senza codice né README, con descrizione su installazione e configurazione di Discord per Windows; non risulta documentazione pubblica che lo indichi come dannoso. |
+| [Discord-RTC-Connecting-Fix-Fix-Install](https://github.com/pinkriverimplode/Discord-RTC-Connecting-Fix-Fix-Install) | Windows | — | — | 🟢 Attivo | Repository senza codice né README, con descrizione su una correzione del problema RTC Connecting di Discord; non risulta documentazione pubblica che lo indichi come dannoso. |
+| [Discord-Black-Screen-Fix-Install-Notes](https://github.com/RopemakerConquer/Discord-Black-Screen-Fix-Install-Notes) | Windows | — | — | 🟢 Attivo | Repository senza codice né README, con descrizione su una correzione dello schermo nero di Discord; non risulta documentazione pubblica che lo indichi come dannoso. |
+| [Discord-Update-Failed-Fix-RbWin300-v1](https://github.com/WarlockPop36/Discord-Update-Failed-Fix-RbWin300-v1) | Windows | — | — | 🟢 Attivo | Repository senza codice né README, con descrizione su una correzione dell'aggiornamento fallito di Discord; non risulta documentazione pubblica che lo indichi come dannoso. |
 | [Vencord-Italiano-Installer](https://github.com/davidev3p0/Vencord-Italiano-Installer) | Windows | Go | GPL-3.0 | 🟢 Attivo | Installer per Windows di Vencord Italiano, scritto in Go. |
 | [QuiTwin](https://github.com/AriesAlex/QuiTwin) | Windows | Rust | MIT | 🟢 Attivo | Launcher in Rust di Equicord per Discord su Windows, resistente agli aggiornamenti. |
 | [custom-vencord-auto-installer](https://github.com/ViqoleBoneless/custom-vencord-auto-installer) | Windows | PowerShell | MIT | 🟢 Attivo | Script PowerShell che installa in automatico una versione personalizzata di Vencord con Git e Node.js. |
@@ -418,11 +421,7 @@ Non sono client, ma servono a installarli, configurarli o a usare versioni parti
 | [dishub-releases](https://github.com/h0yx/dishub-releases) | Windows | — | — | 🟢 Attivo | Gestore di Discord per Windows con più account su sessioni indipendenti; il repository ospita le release. |
 | [discord-desktop-anywhere](https://github.com/siluyla/discord-desktop-anywhere) | Linux, Windows | Python | Apache-2.0 | 🟢 Attivo | Esegue il client desktop ufficiale di Discord nel browser con audio dal vivo, scritto in Python. |
 | [discord-notelemetry](https://github.com/sdqfrmnsyh/discord-notelemetry) | Linux | Shell | — | 🟢 Attivo | Launcher shell che avvia Discord disattivando telemetria, Sentry e crash reporter. |
-| ⚠️ [Discord-Stable-Desktop-Full-Version-Desktop](https://github.com/CubeBoltHide/Discord-Stable-Desktop-Full-Version-Desktop) <sub>(CubeBoltHide)</sub> | Windows | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository sospetto senza codice né README, con testo esca su installazione di Discord per Windows. |
-| ⚠️ [Discord-RTC-Connecting-Fix-Fix-Install](https://github.com/pinkriverimplode/Discord-RTC-Connecting-Fix-Fix-Install) <sub>(pinkriverimplode)</sub> | Windows | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository sospetto senza codice né README, con testo esca su una correzione per Discord RTC. |
-| ⚠️ [Discord-Black-Screen-Fix-Install-Notes](https://github.com/RopemakerConquer/Discord-Black-Screen-Fix-Install-Notes) <sub>(RopemakerConquer)</sub> | Windows | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository sospetto senza codice né README, con testo esca su una correzione dello schermo nero di Discord. |
-| ⚠️ [Discord-Update-Failed-Fix-RbWin300-v1](https://github.com/WarlockPop36/Discord-Update-Failed-Fix-RbWin300-v1) <sub>(WarlockPop36)</sub> | Windows | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository sospetto senza codice né README, con testo esca su una correzione per aggiornamento di Discord fallito. |
-| ⚠️ [Discord-Black-Screen-Fix-Install-Notes](https://github.com/Awarenessuaacclaim/Discord-Black-Screen-Fix-Install-Notes) <sub>(Awarenessuaacclaim)</sub> | Windows | — | — | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository sospetto senza codice, con testo esca identico a quello di altri account su una correzione dello schermo nero. |
+| [Discord-Black-Screen-Fix-Install-Notes](https://github.com/Awarenessuaacclaim/Discord-Black-Screen-Fix-Install-Notes) | Windows | — | — | 🟢 Attivo | Repository senza codice né README, con descrizione su una correzione dello schermo nero di Discord; non risulta documentazione pubblica che lo indichi come dannoso. |
 
 ## Plugin, temi e add-on
 
