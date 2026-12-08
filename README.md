@@ -231,7 +231,6 @@ Riscrivono il client da zero, senza browser né interfaccia web: consumano molta
 | [SakuraCord](https://github.com/SakuraCordApp/SakuraCord) | macOS | Swift | GPL-3.0 | 🟢 Attivo | Client Discord nativo per macOS scritto in Swift e SwiftUI, con DMG scaricabile. |
 | [SwiftyCord](https://github.com/zaderenko/SwiftyCord) | macOS | — | MIT | 🟡 Rallentato | Client nativo per macOS basato su Swiftcord, con modulo proxy Socks5 integrato e architettura rivista. |
 | [flucord](https://github.com/redstone-md/flucord) | Windows, Linux, macOS | Dart | — | 🟢 Attivo | Client desktop nativo sperimentale costruito con Flutter, senza Electron né browser incorporato. |
-| [Lyracord](https://github.com/lambdawesta/Lyracord) | Windows 10 Mobile, Windows 10/11 | C# | MIT | 🟢 Attivo | Client non ufficiale per Windows Phone derivato da Unicord, con voce cifrata, videochiamate e condivisione schermo. |
 | [QDiscord](https://github.com/Gaztin/QDiscord) | Windows, Linux | C++ | MIT | 🗄️ Archiviato | Interfaccia a Discord in C++ con il toolkit Qt; progetto archiviato. |
 | [KindDiscord](https://github.com/nillerusr/KindDiscord) | Linux, Windows | C++ | — | 🔴 Fermo | Client alternativo di Discord scritto in C++ con Qt. |
 | [DiscordWPF](https://github.com/WamWooWam/DiscordWPF) | Windows | C# | — | 🔴 Fermo | Client Discord in C# con WPF, del 2018 e non più sviluppato. |
@@ -295,10 +294,7 @@ Modifiche all'app ufficiale per Android e iOS, e client alternativi per disposit
 | [endcord-mobile](https://github.com/Endcord/endcord-mobile) | Android, iOS | TypeScript | OSL-3.0 | 🟢 Attivo | Versione mobile del progetto Endcord. |
 | [isocord](https://github.com/PalmDevs/isocord) | Android, iOS | TypeScript | Altra | 🟢 Attivo | Ricostruzione libera dell'app mobile in React Native. |
 | [Discord-WearOS](https://github.com/Zaffox/Discord-WearOS) | Wear OS | Kotlin | GPL-3.0 | 🟢 Attivo | Client per smartwatch Wear OS. |
-| [discord-j2me](https://github.com/gtrxAC/discord-j2me) | Java ME (MIDP 1.0/2.0), Symbian, Android | Java | MIT | 🟢 Attivo | Client Discord per telefoni Java ME datati; non più sviluppato in favore di Discofi. |
-| [Discofi](https://github.com/gtrxAC/Discofi) | Java ME (Nokia, Sony Ericsson) | Java | MIT | 🟢 Attivo | Nuovo client Discord per telefoni Java Nokia e Sony Ericsson, erede di Discord J2ME. |
 | [Discofi-Android](https://github.com/gtrxAC/Discofi-Android) | Android 4.x e precedenti | Java | MIT | 🟢 Attivo | Client Discord per vecchi dispositivi Android sotto la versione 5.0, versione Android di Discofi. |
-| [discord-symbian](https://github.com/ruslang02/discord-symbian) | Symbian^3 | TypeScript | GPL-3.0 | 🔴 Fermo | Client Discord per dispositivi Symbian^3 in Qt/QML, che richiede un proxy esterno. |
 | [valenced](https://github.com/Valenced/valenced) | Android, iOS | TypeScript | GPL-3.0 | 🟢 Attivo | Modifica del client mobile di Discord con plugin, tra le più recenti nel monorepo. |
 | [astral](https://github.com/astral-app/astral) | Android, iOS | Rust | AGPL-3.0 | 🟢 Attivo | Mod nativa per Discord su iOS e Android con plugin Lua, temi e pacchetti di icone ed emoji. |
 | [Distra](https://github.com/OMetaVR/Distra) | iOS | TypeScript | GPL-3.0 | 🟢 Attivo | Mod per Discord su iOS che esegue plugin Vendetta, Bunny, Enmity e Aliucord, con temi e icone. |
@@ -324,6 +320,10 @@ Client per hardware su cui Discord non esiste.
 | [Steamcord](https://github.com/Necrosiak/Steamcord) | Steam Deck, Linux | Python | Altra | 🟢 Attivo | Chat vocale, messaggi diretti e condivisione schermo dentro la modalità gioco di Steam. |
 | [discordcc](https://github.com/MCJack123/discordcc) | ComputerCraft (Minecraft) | Lua | — | 🗄️ Archiviato | Client Discord per ComputerCraft, il computer di Minecraft; abbandonato. |
 | [Discord-For-The-Nintendo-Wii-U](https://github.com/Cuppaxx/Discord-For-The-Nintendo-Wii-U) | Nintendo Wii U | C | GPL-3.0 | 🟢 Attivo | Client Discord nativo homebrew per Wii U (Aroma) con chat vocale, fotocamera, Go Live ed emoji. |
+| [Lyracord](https://github.com/lambdawesta/Lyracord) | Windows 10 Mobile, Windows 10/11 | C# | MIT | 🟢 Attivo | Client non ufficiale per Windows Phone derivato da Unicord, con voce cifrata, videochiamate e condivisione schermo. |
+| [discord-j2me](https://github.com/gtrxAC/discord-j2me) | Java ME (MIDP 1.0/2.0), Symbian, Android | Java | MIT | 🟢 Attivo | Client Discord per telefoni Java ME datati; non più sviluppato in favore di Discofi. |
+| [Discofi](https://github.com/gtrxAC/Discofi) | Java ME (Nokia, Sony Ericsson) | Java | MIT | 🟢 Attivo | Nuovo client Discord per telefoni Java Nokia e Sony Ericsson, erede di Discord J2ME. |
+| [discord-symbian](https://github.com/ruslang02/discord-symbian) | Symbian^3 | TypeScript | GPL-3.0 | 🔴 Fermo | Client Discord per dispositivi Symbian^3 in Qt/QML, che richiede un proxy esterno. |
 
 ## Client per account bot
 
