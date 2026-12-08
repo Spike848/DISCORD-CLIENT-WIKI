@@ -340,7 +340,7 @@ Permettono di usare un account bot come se fosse un utente, da app o pannello we
 | [DisPanel](https://github.com/UCreations/DisPanel) | Web | TypeScript | — | 🟡 Rallentato | Pannello web per gestire il proprio bot Discord: statistiche, messaggi, gestione dei server e log. |
 | [SpyAgent-DiscordBotClient](https://github.com/progame1201/SpyAgent-DiscordBotClient) | Windows, macOS, Linux | Python | MIT | 🟢 Attivo | Applicazione console in Python che funge da client per un bot Discord. |
 | [discord-bot-client](https://github.com/sh4den/discord-bot-client) | Windows, macOS, Linux | TypeScript | MIT | 🟢 Attivo | Client per bot Discord che permette di usare il bot tramite una shell. |
-| [Voidcord](https://github.com/B-loom/Voidcord) | Windows | TypeScript | GPL-3.0 | 🟢 Attivo | Client desktop che riunisce account utente e bot Discord in un'unica app, con una finestra per account; scritto con Claude, contro i ToS. |
+| [Voidcord](https://github.com/B-loom/Voidcord) | Windows | TypeScript | GPL-3.0 | 🟢 Attivo | Client desktop che riunisce account utente e bot Discord in un'unica app, con una finestra per account; scritto con l'aiuto dell'IA, contro i ToS. |
 | [discord-bot-control-panel](https://github.com/OrbitPulseShelter/discord-bot-control-panel) | Web | Rust | Altra | 🟢 Attivo | Pannello web per configurare moduli, monitorare i server e gestire un bot Discord. |
 | [diggie](https://github.com/oxydien/diggie) | Windows, Linux | Vue | MIT | 🔴 Fermo | Client grafico basato su Tauri per usare account bot di Discord. |
 | [discord-bot-client-web](https://github.com/B-loom/discord-bot-client-web) | Web | JavaScript | MIT | 🟢 Attivo | Client web per usare un account bot, con connessione al Gateway tramite token, senza server né estensioni. |
