@@ -37,12 +37,12 @@ Le app distribuite da Discord stessa: sono il riferimento per tutti gli altri pr
 | Nome | Piattaforme | Linguaggio | Licenza | Stato | Descrizione |
 |---|---|---|---|---|---|
 | [Discord (Stable)](https://discord.com/download) | Windows, macOS, Linux | JavaScript (Electron) | Proprietaria | 🟢 Attivo | L'app desktop standard, basata su Electron: la versione stabile che usa la maggior parte delle persone. |
-| [Discord PTB](https://support.discord.com/hc/articles/360035675191) | Windows, macOS, Linux | JavaScript (Electron) | Proprietaria | 🟢 Attivo | Public Test Build: riceve le novità qualche giorno prima di Stable; si installa accanto alla versione normale. |
-| [Discord Canary](https://support.discord.com/hc/articles/360035675191) | Windows, macOS, Linux | JavaScript (Electron) | Proprietaria | 🟢 Attivo | Il canale più sperimentale: aggiornamenti quotidiani e funzioni in prova, a volte instabile. |
+| [Discord PTB](https://ptb.discord.com) | Windows, macOS, Linux | JavaScript (Electron) | Proprietaria | 🟢 Attivo | Public Test Build: riceve le novità qualche giorno prima di Stable; si installa accanto alla versione normale. |
+| [Discord Canary](https://canary.discord.com) | Windows, macOS, Linux | JavaScript (Electron) | Proprietaria | 🟢 Attivo | Il canale più sperimentale: aggiornamenti quotidiani e funzioni in prova, a volte instabile. |
 | [Discord Web](https://discord.com/app) | Browser | JavaScript | Proprietaria | 🟢 Attivo | La stessa interfaccia dell'app desktop, nel browser, senza installare niente. |
 | [Discord per Android](https://play.google.com/store/apps/details?id=com.discord) | Android | React Native | Proprietaria | 🟢 Attivo | L'app ufficiale per telefoni e tablet Android. |
 | [Discord per iOS](https://apps.apple.com/app/discord/id985746746) | iOS, iPadOS | React Native | Proprietaria | 🟢 Attivo | L'app ufficiale per iPhone e iPad. |
-| [Discord su console](https://support.discord.com/hc/articles/4419534960919) | Xbox, PlayStation 5 | — | Proprietaria | 🟢 Attivo | Non un client completo: permette di entrare nei canali vocali di Discord dalla console. |
+| [Discord su console](https://discord.com/download) | Xbox, PlayStation 5 | — | Proprietaria | 🟢 Attivo | Non un client completo: permette di entrare nei canali vocali di Discord dalla console. |
 | [Discord Phoenix](https://discord.com) | Windows | Nativo | Proprietaria | 🧪 In sviluppo | Nuovo client desktop nativo di Discord, senza Electron. Esiste solo come build di sviluppo ad accesso riservato, distribuita dai server di Discord; non è ancora pubblico. |
 
 ## Mod del client desktop
@@ -67,12 +67,11 @@ Si installano dentro l'app ufficiale di Discord (o nella versione web) e la este
 | [simple-discord-loader](https://github.com/intrnl/simple-discord-loader) | Windows, macOS, Linux | JavaScript | — | 🔴 Fermo | Caricatore minimale di script per il client desktop. |
 | [Fcord](https://github.com/ellecrydansmesdm/Fcord) | Windows | — | GPL-3.0 | 🟢 Attivo | Mod personalizzabile del client desktop di Discord per Windows, con centinaia di plugin. |
 | [Discordlate](https://github.com/Lorenzune/Discordlate) | Windows | JavaScript | — | 🟡 Rallentato | Iniettore desktop indipendente per il client ufficiale di Discord. |
-| [Newt-Desktop](https://github.com/NewtSpeak/Newt-Desktop) | Windows, macOS, Linux | TypeScript | — | 🟢 Attivo | Client Discord in stile desktop con Tauri e web, con server multipli, voce, palchi e riduzione del rumore. |
 | [Daucord](https://github.com/realdausita/Daucord) | Windows | TypeScript | GPL-3.0 | 🟢 Attivo | Mod leggera di Discord con 609 plugin, installer a un clic e aggiornamenti verificati con SHA-256. |
 | [Vestra](https://github.com/deAYS/Vestra) | Windows | TypeScript | MIT | 🟢 Attivo | Mod desktop open source di Discord con API plugin, libreria di temi e gestore per Windows. |
-| [meoew.com](https://github.com/sqzass/meoew.com) | Windows, macOS, Linux | TypeScript | GPL-3.0 | 🟢 Attivo | Fork di Equibop/Vencord con funzioni extra; si compila da sé o si scarica dalle release. |
 | [Resocord](https://github.com/resocord/Resocord) | Windows, macOS, Linux | TypeScript | GPL-3.0 | 🟢 Attivo | Client Discord personalizzato (Resocord) pensato per la comunità araba. |
 | [Platinum](https://github.com/resocord/Platinum) | — | — | — | 🟢 Attivo | Edizione 'Platinum' di Resocord con pannello voce avanzato e aggiornamenti automatici; scarse informazioni nel repository. |
+| [doiksub](https://github.com/ghxstprey/doiksub) | Windows, macOS, Linux, browser | TypeScript | GPL-3.0 | 🟢 Attivo | Fork di Vencord con una selezione di plugin, pacchetti di funzioni propri e plugin presi da Equicord; funziona anche nel browser. |
 | ⚠️ [Vencord](https://github.com/shellleechsalvage/Vencord) <sub>(shellleechsalvage)</sub> | Windows | — | GPL-3.0 | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Ricarica di Vencord da account sconosciuto, con descrizione piena di parole chiave; origine non verificabile. |
 | ⚠️ [BetterDiscord](https://github.com/betterdiscordbd/BetterDiscord) <sub>(betterdiscordbd)</sub> | — | TypeScript | MIT | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Copia di BetterDiscord con descrizione da esca per download gratuiti e confronti con Vencord; origine dubbia. |
 | ⚠️ [BetterDiscord](https://github.com/Shlo3796/BetterDiscord) <sub>(Shlo3796)</sub> | Windows, macOS, Linux | TypeScript | MIT | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Copia di BetterDiscord pubblicata da un account sconosciuto, con tag eterogenei e senza legame con il progetto originale. |
@@ -106,6 +105,8 @@ App separate dal client ufficiale che caricano però l'interfaccia web di Discor
 | [Vessel](https://github.com/SauravSreejith/Vessel) | Linux | JavaScript | — | 🟢 Attivo | Wrapper Electron leggero per Discord su Linux, distribuito come AppImage. |
 | [Dislite](https://github.com/git-psi/Dislite) | Windows, Linux | TypeScript | MIT | 🟢 Attivo | Client Discord leggero basato su Tauri e SolidJS, con voce nativa e avvio rapido. |
 | [TwinCord](https://github.com/Peragami/TwinCord) | Windows | C# | — | 🟢 Attivo | Wrapper leggero di Discord per Windows (C#, WebView2) che permette di tenere due account aperti insieme. |
+| [meoew.com](https://github.com/sqzass/meoew.com) | Windows, macOS, Linux | TypeScript | GPL-3.0 | 🟢 Attivo | Fork di Vesktop con il mod doiksub già installato al posto di Vencord; condivisione schermo con audio su Linux. |
+| [Pingcord](https://github.com/Giveaways-plusplus/Pingcord) | Windows | JavaScript | — | 🔴 Fermo | Client locale per Windows che si installa con uno script; sviluppo interrotto. |
 | ⚠️ [discord-desktop-client](https://github.com/discord-desktop-client/discord-desktop-client) <sub>(discord-desktop-client)</sub> | Windows | TypeScript | MIT | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository con descrizione da esca di download ("free open-source") che cita Vencord; origine poco chiara. |
 
 ## Client desktop nativi
@@ -159,7 +160,6 @@ Riscrivono il client da zero, senza browser né interfaccia web: consumano molta
 | [Fshcord](https://github.com/fsh-org/Fshcord) | Web | JavaScript | MIT | 🟢 Attivo | Client Discord alternativo, aperto e leggero. |
 | [fbdc](https://github.com/nakidai/fbdc) | Linux | Python | BSD-2-Clause | 🔴 Fermo | Client Discord basato sul filesystem, scritto in Python. |
 | [Ferrocord](https://github.com/LB45440078L/Ferrocord) | Windows, macOS, Linux | Rust | BSD-3-Clause | 🟢 Attivo | Client Discord veloce in Rust con interfaccia egui, voce, video e plugin Luau. |
-| [client](https://github.com/yepcord/client) | Web | TypeScript | AGPL-3.0 | 🔴 Fermo | Client per YEPCord, server compatibile con Discord. |
 | [bardo](https://github.com/luchoov/bardo) | Windows | Rust | MIT | 🟢 Attivo | Client Discord leggero solo vocale per il gaming, in Rust con Slint. |
 | [DragCord](https://github.com/Fawzyy34/DragCord) | Windows | Rust | GPL-3.0 | 🟢 Attivo | Client Discord nativo e leggero per Windows con chat, voce e Go Live, in Rust con Iced. |
 | [ReCore](https://github.com/leriart/ReCore) | Windows, macOS, Linux | Rust | GPL-3.0 | 🟢 Attivo | Client Discord nativo con aspetto da terminale e lettore di temi CSS di Discord. |
@@ -178,12 +178,14 @@ Riscrivono il client da zero, senza browser né interfaccia web: consumano molta
 | [Lil-Disc](https://github.com/vomitselfie/Lil-Disc) | Linux, Windows | Go | GPL-3.0 | 🟢 Attivo | Client Discord nativo con interfaccia GTK, senza Electron. |
 | [discidium](https://github.com/ominit/discidium) | Linux, Windows, macOS | Nix | Apache-2.0 | 🟢 Attivo | Client Discord scritto in Rust, basato su un sistema di plugin. |
 | [astra-ds-en](https://github.com/Flaim92/astra-ds-en) | Windows, Linux | C | GPL-3.0 | 🟢 Attivo | Client Discord scritto in C, molto leggero (circa 3 MB di RAM a riposo), con voce cifrata E2EE, thread e forum. |
-| [spacebar_client](https://github.com/Kirari04/spacebar_client) | Multipiattaforma (Flutter) | Dart | — | 🗄️ Archiviato | Client per Spacebar (alternativa compatibile con Discord) scritto in Dart; repository archiviato dal 2023. |
 | [rustcord](https://github.com/111citex/rustcord) | Windows, macOS, Linux | Rust | GPL-3.0 | 🟢 Attivo | Client Discord non ufficiale nativo in Rust con GPUI; progetto educativo che avverte del rischio per l'account. |
 | [Litecord](https://github.com/ganddtn40/Litecord) | Windows, Linux | Rust | GPL-3.0 | 🟢 Attivo | Client Discord nativo in Rust con Slint e Skia, senza motore browser, con voce, video e condivisione schermo. |
 | [VibeCord](https://github.com/NullPointerGang/VibeCord) | macOS | Swift | — | 🗄️ Archiviato | Client Discord scritto in Swift per macOS; repository archiviato. |
 | [NativeCord](https://github.com/gnustella-lab/NativeCord) | Windows | C++ | — | 🗄️ Archiviato | Client Discord nativo Win32 in C++17 ricostruito dalla build ufficiale 1.0.9262, senza Electron; repository archiviato. |
 | [discord-native](https://github.com/turin-dev/discord-native) | Windows | Dart | MIT | 🟢 Attivo | Client Discord nativo non ufficiale per Windows realizzato con Flutter, con voce v8, DAVE e WebRTC. |
+| [Nvicord-ui](https://github.com/Euro20179/Nvicord-ui) | Windows, macOS, Linux | Lua | — | 🔴 Fermo | Interfaccia grafica per Nvicord, client Discord scritto in Lua. |
+| [giskord](https://github.com/jogramming/giskord) | Linux | Go | — | 🔴 Fermo | Client GTK molto semplice, scritto per divertimento; funziona anche con account bot. |
+| [waicord](https://github.com/va1dy/waicord) | Windows, macOS, Linux | TypeScript | MIT | 🟢 Attivo | Client alternativo in Rust e Tauri: usa la WebView di sistema invece di Electron, avvio rapido e pochi MB. |
 | ⚠️ [RustCord](https://github.com/RustCord-desktop/RustCord) <sub>(RustCord-desktop)</sub> | Windows, macOS, Linux | Rust | Altra | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Presunto client Rust leggero con descrizione e tag orientati al download e all'installazione, tipici dello SEO-spam. |
 | ⚠️ [yapfast](https://github.com/Aspirationpneumoniadesertwillow707/yapfast) <sub>(Aspirationpneumoniadesertwillow707)</sub> | — | — | Altra | ⚠️ Sospetto | **Probabile spam o malware, non scaricare.** Repository senza codice dichiarato che copia la descrizione di un client Rust e usa tag estranei, tipici dello SEO-spam. |
 
@@ -203,7 +205,6 @@ Discord dentro il terminale, con interfaccia testuale (TUI) usabile da tastiera.
 | [ToastCord](https://github.com/lhitori/ToastCord) | Windows, macOS, Linux | Python | — | 🗄️ Archiviato | Interfaccia testuale per Discord, dismessa. |
 | [discord-curses](https://github.com/RX14/discord-curses) | Linux, macOS | TypeScript | — | 🔴 Fermo | Uno dei primi client da terminale, abbandonato. |
 | [Relief](https://github.com/cockier/Relief) | Windows, macOS, Linux | Go | — | 🟢 Attivo | Self-client per Discord scritto in Go e controllato da comandi, che usa un account utente. |
-| [Nvicord-ui](https://github.com/Euro20179/Nvicord-ui) | Windows, macOS, Linux | Lua | — | 🔴 Fermo | Interfaccia grafica per Nvicord, client Discord per terminale scritto in Lua. |
 | [discord-shell](https://github.com/johan-perso/discord-shell) | Windows, macOS, Linux | JavaScript | MIT | 🔴 Fermo | Shell per Discord che supporta account utente. |
 | [discore](https://github.com/junhg0211/discore) | Windows, macOS, Linux | JavaScript | — | 🟡 Rallentato | Client Discord con interfaccia testuale (TUI). |
 | [Distord](https://github.com/Tamino1230/Distord) | Windows, macOS, Linux | Python | MIT | 🟢 Attivo | Applicazione Python che porta un client Discord nel terminale. |
@@ -285,7 +286,6 @@ Non sono client, ma servono a installarli, configurarli o a usare versioni parti
 | [DiscordLauncher](https://github.com/Zyrenth/DiscordLauncher) | Windows | — | GPL-3.0 | 🗄️ Archiviato | Avvia vecchie versioni del client ufficiale. |
 | [reUpdater](https://github.com/cordpackers/reUpdater) | Windows | C++ | MIT | 🟡 Rallentato | Ricostruzione open source dell'aggiornatore del client ufficiale. |
 | [Discord-ElectronX](https://github.com/0x4c756e61/Discord-ElectronX) | Windows, Linux | — | — | 🔴 Fermo | Fa girare il client ufficiale con qualsiasi versione di Electron. |
-| [filehashes](https://github.com/Lightcord/filehashes) | Windows | JavaScript | — | 🔴 Fermo | Elenco di hash di file verificati e fidati per Lightcord. |
 | [status-toolkit](https://github.com/ArviiSoft/status-toolkit) | Windows, macOS, Linux | JavaScript | MIT | 🟢 Attivo | Strumento JavaScript per cambiare la piattaforma riportata da Discord, con interfaccia che segue il tema. |
 | [discord-manager-menu](https://github.com/hafiz-muhammad/discord-manager-menu) | Linux | Shell | MIT | 🔴 Fermo | Script bash che semplifica installazione e aggiornamento di Discord su Linux. |
 | [Wumpdle](https://github.com/cordpackers/Wumpdle) | Windows | JavaScript | AGPL-3.0 | 🗄️ Archiviato | Emulatore del server di aggiornamento per le app desktop di Discord modificate; archiviato. |
