@@ -1,0 +1,36 @@
+name: "Link rotto o pericoloso"
+description: "Segnala un link che non funziona o che porta a una copia sospetta"
+title: "[Link] "
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: "Nome del progetto"
+      placeholder: "Come appare nella tabella"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Link da controllare"
+      placeholder: "Scrivilo con hxxps:// se è sospetto"
+    validations:
+      required: true
+  - type: dropdown
+    id: problema
+    attributes:
+      label: "Problema"
+      options:
+        - "Non si apre"
+        - "Porta a un altro progetto"
+        - "Copia non ufficiale"
+        - "Possibile malware"
+    validations:
+      required: true
+  - type: textarea
+    id: dettagli
+    attributes:
+      label: "Dettagli"
+      description: "Cosa hai notato? Non allegare file sospetti."
+    validations:
+      required: true
