@@ -1,0 +1,38 @@
+name: "Dato sbagliato"
+description: "Correggi un'informazione su un progetto già in elenco"
+title: "[Correzione] "
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: "Nome del progetto"
+      placeholder: "Come appare nella tabella"
+    validations:
+      required: true
+  - type: dropdown
+    id: campo
+    attributes:
+      label: "Cosa va corretto"
+      options:
+        - "Link"
+        - "Piattaforme"
+        - "Linguaggio"
+        - "Licenza"
+        - "Stato"
+        - "Descrizione"
+    validations:
+      required: true
+  - type: textarea
+    id: corretto
+    attributes:
+      label: "Dato corretto"
+      description: "Scrivi il valore giusto."
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: "Fonte"
+      placeholder: "Link che lo conferma"
+    validations:
+      required: true
