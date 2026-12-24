@@ -1,0 +1,37 @@
+name: "Stato cambiato"
+description: "Segnala un progetto fermo, archiviato o tornato attivo"
+title: "[Stato] "
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: "Nome del progetto"
+      placeholder: "Come appare nella tabella"
+    validations:
+      required: true
+  - type: dropdown
+    id: stato
+    attributes:
+      label: "Nuovo stato"
+      options:
+        - "🟢 Attivo"
+        - "🟡 Rallentato"
+        - "🔴 Fermo"
+        - "🗄️ Archiviato"
+        - "🧪 In sviluppo"
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: "Ultimo aggiornamento del progetto"
+      placeholder: "2026-12-24"
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: "Fonte"
+      placeholder: "Link all'ultimo commit o alla release"
+    validations:
+      required: true
