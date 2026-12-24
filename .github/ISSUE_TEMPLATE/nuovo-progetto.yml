@@ -1,0 +1,65 @@
+name: "Progetto mancante"
+description: "Segnala un client, una mod o uno strumento che manca nella wiki"
+title: "[Nuovo] "
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: "Nome del progetto"
+      placeholder: "BACKCORD"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Link ufficiale"
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: "Categoria"
+      options:
+        - "Client ufficiali"
+        - "Mod del client desktop"
+        - "Client desktop basati sul web"
+        - "Client desktop nativi"
+        - "Client da terminale"
+        - "Mod e client per smartphone"
+        - "Console, retro e dispositivi particolari"
+        - "Client per account bot"
+        - "Strumenti collegati"
+        - "Plugin, temi e add-on"
+        - "Selfbot"
+        - "Librerie per selfbot"
+    validations:
+      required: true
+  - type: input
+    id: piattaforme
+    attributes:
+      label: "Piattaforme"
+      placeholder: "Windows, macOS, Linux"
+    validations:
+      required: true
+  - type: input
+    id: linguaggio
+    attributes:
+      label: "Linguaggio"
+      placeholder: "Rust"
+    validations:
+      required: false
+  - type: input
+    id: licenza
+    attributes:
+      label: "Licenza"
+      placeholder: "MIT, oppure — se manca"
+    validations:
+      required: false
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: "Descrizione breve"
+      description: "Una frase: cosa fa e cosa lo distingue dagli altri."
+    validations:
+      required: true
